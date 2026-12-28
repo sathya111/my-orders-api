@@ -1,0 +1,14 @@
+apiVersion: https://coreos.com
+kind: ServiceMonitor
+metadata:
+  name: my-orders-api
+  labels:
+    release: monitoring
+spec:
+  selector:
+    matchLabels:
+      app: my-orders-api
+  endpoints:
+  - port: http
+    path: /metrics
+    interval: 15s
