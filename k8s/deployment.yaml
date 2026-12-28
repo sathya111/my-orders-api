@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
       - name: my-orders-api
-        image: YOUR_DOCKERHUB_USER/my-orders-api:v1
+        image: sathya111/my-orders-api:v1
         ports:
         - name: http
           containerPort: 5000
